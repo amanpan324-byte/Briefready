@@ -2,7 +2,6 @@ import path from "node:path";
 import { defineConfig, type UserConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
-import { visualEdits } from "@emergentbase/visual-edits/vite";
 
 // Supervisor exports DISABLE_HOT_RELOAD=true when the platform sets ENABLE_RELOAD=false.
 const hotReloadDisabled = process.env.DISABLE_HOT_RELOAD === "true";
@@ -27,6 +26,18 @@ async function loadEmergentOverlay() {
   }
 }
 
+// Emergent-only dev tooling; not published on npm, so it is optional and loaded only if installed.
+async function loadVisualEdits() {
+  if (visualEditsDisabled) return null;
+  try {
+    // @ts-ignore -- optional dependency
+    const mod = await import("@emergentbase/visual-edits/vite");
+    return mod.visualEdits();
+  } catch {
+    return null;
+  }
+}
+
 // Pod inotify quota is node-shared and routinely exhausted; native fs.watch EMFILEs at
 // boot. Polling is the load-bearing default (set before Vite evaluates the config).
 if (!hotReloadDisabled) {
@@ -36,11 +47,12 @@ if (!hotReloadDisabled) {
 // https://vite.dev/config/
 export default defineConfig(async () => {
   const emergentOverlay = await loadEmergentOverlay();
+  const visualEdits = await loadVisualEdits();
   return {
     plugins: [
       react(),
       tailwindcss(),
-      ...(visualEditsDisabled ? [] : [visualEdits()]),
+      ...(visualEdits ? [visualEdits] : []),
       // No isServe guard: this factory takes no ConfigEnv arg, so build purity here rests
       // on the package's own `apply: "serve"`.
       ...(emergentOverlay ? [emergentOverlay] : []),
