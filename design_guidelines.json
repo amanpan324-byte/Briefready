@@ -1,0 +1,153 @@
+{
+  "theme_strategy": {
+    "default_mode": "dark",
+    "supported_modes": ["dark", "light"],
+    "narrative_theme": "Cinematic AI Workspace & Project Theater",
+    "theme_description": "A high-end, immersive streaming-theater aesthetic reimagined strictly for elite project briefing and SaaS product design. Deep dark canvas with rich charcoal tiers, Netflix Crimson (#E50914) kinetic focal triggers, Violet AI pulse (#8B5CF6), crisp translucent crystal glass, and smooth horizontal card carousels."
+  },
+  "typography": {
+    "font_family_heading": "'Geist Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+    "font_family_body": "'Geist Variable', -apple-system, BlinkMacSystemFont, sans-serif",
+    "font_family_mono": "'Geist Mono Variable', 'IBM Plex Mono', monospace",
+    "rules": {
+      "anti_default_rule": "Strictly no generic Inter, Roboto, or Open Sans on headings. Use tight tracking on headlines (tracking-tight to tracking-tighter) and uppercase spaced labels (tracking-[0.2em] text-xs font-semibold).",
+      "h1_ceiling": "text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight",
+      "h2_section": "text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight",
+      "h3_subsection": "text-xl sm:text-2xl font-semibold tracking-tight",
+      "h4_card": "text-lg sm:text-xl font-medium tracking-tight",
+      "body_base": "text-base font-normal leading-relaxed text-[#B3B3B3] dark:text-[#B3B3B3]",
+      "body_small": "text-sm text-[#8E8E93]",
+      "label_overline": "text-xs font-mono uppercase tracking-[0.2em] text-red-500 font-semibold"
+    }
+  },
+  "colors": {
+    "dark": {
+      "background_primary": "#080808",
+      "background_secondary": "#141414",
+      "card_surface": "#1C1C1C",
+      "card_surface_hover": "#262626",
+      "card_elevated": "#222222",
+      "accent_primary": "#E50914",
+      "accent_primary_hover": "#F40612",
+      "accent_secondary": "#8B5CF6",
+      "accent_secondary_hover": "#7C3AED",
+      "text_primary": "#FFFFFF",
+      "text_secondary": "#B3B3B3",
+      "text_muted": "#757575",
+      "border_subtle": "rgba(255, 255, 255, 0.08)",
+      "border_prominent": "rgba(255, 255, 255, 0.16)",
+      "border_accent": "rgba(229, 9, 20, 0.4)",
+      "ambient_glow_red": "radial-gradient(ellipse at top, rgba(229, 9, 20, 0.18) 0%, rgba(8, 8, 8, 0) 70%)",
+      "ambient_glow_violet": "radial-gradient(circle at 80% 20%, rgba(139, 92, 246, 0.12) 0%, transparent 60%)"
+    },
+    "light": {
+      "background_primary": "#F8F9FA",
+      "background_secondary": "#FFFFFF",
+      "card_surface": "#FFFFFF",
+      "card_surface_hover": "#F1F3F5",
+      "card_elevated": "#FFFFFF",
+      "accent_primary": "#E50914",
+      "accent_primary_hover": "#C7000B",
+      "accent_secondary": "#7C3AED",
+      "accent_secondary_hover": "#6D28D9",
+      "text_primary": "#111827",
+      "text_secondary": "#4B5563",
+      "text_muted": "#6B7280",
+      "border_subtle": "#E5E7EB",
+      "border_prominent": "#D1D5DB",
+      "border_accent": "rgba(229, 9, 20, 0.3)"
+    },
+    "rules": {
+      "forbidden_colors": "Do NOT use #7351B7 or muddy teal #1B93A4. Limit primary #E50914 strictly to key actions and brand accents. Avoid full-screen generic gradients; use subtle textured glow and rim lighting."
+    }
+  },
+  "surfaces_and_textures": {
+    "header_nav": "backdrop-blur-xl bg-[#080808]/85 dark:bg-[#080808]/85 border-b border-white/10 z-50 sticky top-0 transition-all duration-300",
+    "hero_banner": "relative overflow-hidden bg-gradient-to-b from-[#141414] via-[#080808] to-[#080808] border-b border-white/5",
+    "project_card": "bg-[#1C1C1C] border border-white/8 hover:border-red-600/50 hover:shadow-[0_10px_30px_rgba(229,9,20,0.18)] transition-all duration-300 rounded-xl overflow-hidden group",
+    "carousel_row": "flex gap-5 overflow-x-auto scrollbar-none py-4 px-2 snap-x snap-mandatory scroll-smooth",
+    "crystal_modal": "backdrop-blur-2xl bg-[#141414]/95 border border-white/15 shadow-[0_25px_50px_rgba(0,0,0,0.8)] rounded-2xl",
+    "tracing_beam": "relative before:absolute before:inset-0 before:rounded-xl before:p-[1px] before:bg-gradient-to-r before:from-red-600/40 before:via-violet-600/30 before:to-transparent before:-z-10"
+  },
+  "layout_and_grids": {
+    "container_padding": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "carousel_card_dimensions": {
+      "standard": "min-w-[280px] sm:min-w-[320px] md:min-w-[360px] max-w-[380px] h-[340px] flex-shrink-0 snap-start",
+      "hero_featured": "w-full min-h-[380px] lg:min-h-[460px] rounded-2xl p-8 sm:p-12 flex flex-col justify-end relative overflow-hidden"
+    },
+    "dashboard_grid": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6",
+    "bento_tetris_spec": "grid grid-cols-1 md:grid-cols-8 lg:grid-cols-12 gap-6 md:gap-8"
+  },
+  "component_path": {
+    "navbar": "/app/frontend/src/components/layout/Navbar.jsx",
+    "sidebar": "/app/frontend/src/components/layout/Sidebar.jsx",
+    "footer": "/app/frontend/src/components/layout/Footer.jsx",
+    "hero_section": "/app/frontend/src/components/home/HeroSection.jsx",
+    "horizontal_carousel": "/app/frontend/src/components/common/HorizontalCarousel.jsx",
+    "project_card": "/app/frontend/src/components/common/ProjectCard.jsx",
+    "feature_card": "/app/frontend/src/components/common/FeatureCard.jsx",
+    "stats_card": "/app/frontend/src/components/common/StatsCard.jsx",
+    "ai_chat_window": "/app/frontend/src/components/ai/AIChatWindow.jsx",
+    "chat_message": "/app/frontend/src/components/ai/ChatMessage.jsx",
+    "brief_form": "/app/frontend/src/components/brief/BriefForm.jsx",
+    "brief_editor": "/app/frontend/src/components/brief/BriefEditor.jsx",
+    "timeline": "/app/frontend/src/components/common/Timeline.jsx",
+    "progress_bar": "/app/frontend/src/components/common/ProgressBar.jsx",
+    "modal": "/app/frontend/src/components/common/Modal.jsx",
+    "loading_skeleton": "/app/frontend/src/components/common/LoadingSkeleton.jsx",
+    "empty_state": "/app/frontend/src/components/common/EmptyState.jsx",
+    "protected_route": "/app/frontend/src/components/auth/ProtectedRoute.jsx"
+  },
+  "image_urls": {
+    "hero_cinematic_workspace": {
+      "url": "https://images.unsplash.com/photo-1742046335792-060080d72460?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwxfHxjaW5lbWF0aWMlMjB3b3Jrc3BhY2UlMjBkYXJrfGVufDB8fHx8MTc5NjY1Nzk1N3ww&ixlib=rb-4.1.0&q=85",
+      "category": "Hero Background / Featured Backdrop",
+      "description": "Dark cinematic workspace with warm ambient glow and screen lighting for BriefReady hero section"
+    },
+    "studio_monitor_editing": {
+      "url": "https://images.pexels.com/photos/24497392/pexels-photo-24497392.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "category": "Interactive Preview / AI Studio Hero Card",
+      "description": "Curved high-end monitor displaying editing interface in dark studio mood lighting"
+    },
+    "creative_agency_desk": {
+      "url": "https://images.pexels.com/photos/1714202/pexels-photo-1714202.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "category": "Template / Project Showcase",
+      "description": "Modern studio workspace with dual displays showing system blueprints"
+    },
+    "tablet_brief_drafting": {
+      "url": "https://images.pexels.com/photos/41282168/pexels-photo-41282168.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "category": "Workflow / Requirement Analyzer Card",
+      "description": "Product specialist drafting system architecture and briefs on precision tablet"
+    },
+    "keynote_stage_audience": {
+      "url": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHwyfHx0ZWNoJTIwY29uZmVyZW5jZSUyMGF1ZGllbmNlJTIwZGFya3xlbnwwfHx8fDE3OTY2NTc5NjB8MA&ixlib=rb-4.1.0&q=85",
+      "category": "Social Proof / Enterprise Briefing Preview",
+      "description": "Cinematic tech keynote stage highlighting high-impact product releases"
+    }
+  },
+  "motion_and_interactions": {
+    "engine": "Framer Motion & CSS transitions",
+    "rules": {
+      "button_hover": "hover:scale-[1.02] active:scale-[0.98] transition-transform duration-200",
+      "carousel_card_hover": "hover:scale-[1.04] hover:-translate-y-1.5 transition-all duration-300 z-10",
+      "hero_fade_in": "{ initial: { opacity: 0, y: 24 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.65, ease: [0.16, 1, 0.3, 1] } }",
+      "drawer_sidebar": "{ initial: { x: -280 }, animate: { x: 0 }, exit: { x: -280 } }",
+      "tab_transition": "{ initial: { opacity: 0, scale: 0.98 }, animate: { opacity: 1, scale: 1 }, transition: { duration: 0.2 } }"
+    }
+  },
+  "accessibility_and_testing": {
+    "data_testid_convention": "All clickable buttons, nav items, search inputs, tabs, form fields, project cards, and modals MUST possess role-based kebab-case data-testid tags (e.g. data-testid='create-brief-button', data-testid='brief-title-input', data-testid='ai-studio-send-button', data-testid='approve-brief-button').",
+    "contrast_standard": "Strictly WCAG AA / APCA compliant. #B3B3B3 on #1C1C1C yields > 6:1 ratio. Interactive state text colors must be explicitly preserved on hover (e.g., hover:text-white).",
+    "reduced_motion": "Always wrap motion transforms or provide fallback classes to respect prefers-reduced-motion."
+  },
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": [
+    "Never make a generic flat admin dashboard or generic video streaming clone. The product is BRIEFREADY — an AI project briefing engine with Netflix-grade theatrical cinematic finish.",
+    "Use deep dark backgrounds (#080808, #141414, #1C1C1C) with Netflix Crimson (#E50914) as the focal trigger CTA, supported by Violet (#8B5CF6) for AI intelligence states.",
+    "Navigation bar must NEVER be completely transparent. Use frosted crystal glass (backdrop-blur-xl bg-[#080808]/85 border-b border-white/10). Always display logo, direct links, search/filter, and user profile.",
+    "Horizontal scrolling carousels must feature Netflix-style smooth scrolling, next/previous arrow navigation buttons, category tags, visual progress indicators, and status badges ('Draft', 'In Review', 'Approved', 'Ready').",
+    "Multi-step brief builder must feature smooth progress indicators, real-time brief outline preview, step transitions, and validation.",
+    "AI Studio must feature conversational chat stream simulation, suggested prompt pills, missing requirement badges, AI recommendation highlights, and 1-click 'Apply to Brief' action.",
+    "Generated Brief Editor must provide rich structured sections (Overview, Objectives, Scope, Deliverables, Milestones, Acceptance Criteria), editable inline, approval status toggle, and PDF download generation.",
+    "All interactive elements MUST have valid data-testid attributes for testing."
+  ]
+}
