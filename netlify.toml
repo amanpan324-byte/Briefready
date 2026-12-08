@@ -1,0 +1,13 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  DISABLE_VISUAL_EDITS = "true"
+  DISABLE_EMERGENT_OVERLAY = "true"
+
+# Client-side routing: serve the SPA shell for every path.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
